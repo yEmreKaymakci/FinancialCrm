@@ -28,13 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.panel2 = new System.Windows.Forms.Panel();
-            this.label3 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.button7 = new System.Windows.Forms.Button();
             this.button1 = new System.Windows.Forms.Button();
             this.button8 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
+            this.btnBanksForm = new System.Windows.Forms.Button();
             this.button6 = new System.Windows.Forms.Button();
             this.button4 = new System.Windows.Forms.Button();
             this.button3 = new System.Windows.Forms.Button();
@@ -54,32 +52,11 @@
             this.label1 = new System.Windows.Forms.Label();
             this.panel4 = new System.Windows.Forms.Panel();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            this.panel2.SuspendLayout();
             this.panel1.SuspendLayout();
             this.panel3.SuspendLayout();
             this.panel4.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
-            // 
-            // panel2
-            // 
-            this.panel2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(49)))), ((int)(((byte)(124)))), ((int)(((byte)(193)))));
-            this.panel2.Controls.Add(this.label3);
-            this.panel2.Location = new System.Drawing.Point(2, 0);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1171, 44);
-            this.panel2.TabIndex = 13;
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label3.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.label3.Location = new System.Drawing.Point(11, 8);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(121, 24);
-            this.label3.TabIndex = 3;
-            this.label3.Text = "Banka Formu";
             // 
             // panel1
             // 
@@ -87,14 +64,14 @@
             this.panel1.Controls.Add(this.button7);
             this.panel1.Controls.Add(this.button1);
             this.panel1.Controls.Add(this.button8);
-            this.panel1.Controls.Add(this.button2);
+            this.panel1.Controls.Add(this.btnBanksForm);
             this.panel1.Controls.Add(this.button6);
             this.panel1.Controls.Add(this.button4);
             this.panel1.Controls.Add(this.button3);
             this.panel1.Controls.Add(this.button5);
-            this.panel1.Location = new System.Drawing.Point(2, 44);
+            this.panel1.Location = new System.Drawing.Point(2, 3);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(257, 558);
+            this.panel1.Size = new System.Drawing.Size(257, 599);
             this.panel1.TabIndex = 12;
             // 
             // button7
@@ -133,17 +110,18 @@
             this.button8.Text = "Çıkış Yap";
             this.button8.UseVisualStyleBackColor = false;
             // 
-            // button2
+            // btnBanksForm
             // 
-            this.button2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(92)))), ((int)(((byte)(120)))));
-            this.button2.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.button2.ForeColor = System.Drawing.SystemColors.ButtonFace;
-            this.button2.Location = new System.Drawing.Point(29, 75);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(199, 49);
-            this.button2.TabIndex = 2;
-            this.button2.Text = "Bankalar";
-            this.button2.UseVisualStyleBackColor = false;
+            this.btnBanksForm.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(20)))), ((int)(((byte)(92)))), ((int)(((byte)(120)))));
+            this.btnBanksForm.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.btnBanksForm.ForeColor = System.Drawing.SystemColors.ButtonFace;
+            this.btnBanksForm.Location = new System.Drawing.Point(29, 75);
+            this.btnBanksForm.Name = "btnBanksForm";
+            this.btnBanksForm.Size = new System.Drawing.Size(199, 49);
+            this.btnBanksForm.TabIndex = 2;
+            this.btnBanksForm.Text = "Bankalar";
+            this.btnBanksForm.UseVisualStyleBackColor = false;
+            this.btnBanksForm.Click += new System.EventHandler(this.btnBanksForm_Click);
             // 
             // button6
             // 
@@ -207,9 +185,9 @@
             this.panel3.Controls.Add(this.label2);
             this.panel3.Controls.Add(this.txtBillId);
             this.panel3.Controls.Add(this.label1);
-            this.panel3.Location = new System.Drawing.Point(265, 50);
+            this.panel3.Location = new System.Drawing.Point(265, 3);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(886, 244);
+            this.panel3.Size = new System.Drawing.Size(886, 265);
             this.panel3.TabIndex = 15;
             // 
             // btnUpdateBill
@@ -217,18 +195,19 @@
             this.btnUpdateBill.BackColor = System.Drawing.Color.Silver;
             this.btnUpdateBill.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.btnUpdateBill.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnUpdateBill.Location = new System.Drawing.Point(675, 179);
+            this.btnUpdateBill.Location = new System.Drawing.Point(675, 201);
             this.btnUpdateBill.Name = "btnUpdateBill";
             this.btnUpdateBill.Size = new System.Drawing.Size(173, 49);
             this.btnUpdateBill.TabIndex = 12;
             this.btnUpdateBill.Text = "Ödeme Güncelle";
             this.btnUpdateBill.UseVisualStyleBackColor = false;
+            this.btnUpdateBill.Click += new System.EventHandler(this.btnUpdateBill_Click);
             // 
             // txtBillPeriod
             // 
             this.txtBillPeriod.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
             this.txtBillPeriod.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.txtBillPeriod.Location = new System.Drawing.Point(109, 140);
+            this.txtBillPeriod.Location = new System.Drawing.Point(109, 156);
             this.txtBillPeriod.Name = "txtBillPeriod";
             this.txtBillPeriod.Size = new System.Drawing.Size(767, 32);
             this.txtBillPeriod.TabIndex = 7;
@@ -238,18 +217,19 @@
             this.btnRemoveBill.BackColor = System.Drawing.Color.Silver;
             this.btnRemoveBill.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.btnRemoveBill.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnRemoveBill.Location = new System.Drawing.Point(496, 179);
+            this.btnRemoveBill.Location = new System.Drawing.Point(496, 201);
             this.btnRemoveBill.Name = "btnRemoveBill";
             this.btnRemoveBill.Size = new System.Drawing.Size(173, 49);
             this.btnRemoveBill.TabIndex = 11;
             this.btnRemoveBill.Text = "Ödeme Sİl";
             this.btnRemoveBill.UseVisualStyleBackColor = false;
+            this.btnRemoveBill.Click += new System.EventHandler(this.btnRemoveBill_Click);
             // 
             // label5
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label5.Location = new System.Drawing.Point(30, 143);
+            this.label5.Location = new System.Drawing.Point(30, 159);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(74, 24);
             this.label5.TabIndex = 6;
@@ -260,18 +240,19 @@
             this.btnCreateBill.BackColor = System.Drawing.Color.Silver;
             this.btnCreateBill.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.btnCreateBill.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnCreateBill.Location = new System.Drawing.Point(317, 179);
+            this.btnCreateBill.Location = new System.Drawing.Point(317, 201);
             this.btnCreateBill.Name = "btnCreateBill";
             this.btnCreateBill.Size = new System.Drawing.Size(173, 49);
             this.btnCreateBill.TabIndex = 10;
             this.btnCreateBill.Text = "Yeni Ödeme";
             this.btnCreateBill.UseVisualStyleBackColor = false;
+            this.btnCreateBill.Click += new System.EventHandler(this.btnCreateBill_Click);
             // 
             // txtBillAmount
             // 
             this.txtBillAmount.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
             this.txtBillAmount.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.txtBillAmount.Location = new System.Drawing.Point(109, 94);
+            this.txtBillAmount.Location = new System.Drawing.Point(109, 105);
             this.txtBillAmount.Name = "txtBillAmount";
             this.txtBillAmount.Size = new System.Drawing.Size(767, 32);
             this.txtBillAmount.TabIndex = 5;
@@ -281,18 +262,19 @@
             this.btnBillList.BackColor = System.Drawing.Color.Silver;
             this.btnBillList.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
             this.btnBillList.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.btnBillList.Location = new System.Drawing.Point(138, 179);
+            this.btnBillList.Location = new System.Drawing.Point(138, 201);
             this.btnBillList.Name = "btnBillList";
             this.btnBillList.Size = new System.Drawing.Size(173, 49);
             this.btnBillList.TabIndex = 9;
             this.btnBillList.Text = "Ödeme Listesi";
             this.btnBillList.UseVisualStyleBackColor = false;
+            this.btnBillList.Click += new System.EventHandler(this.btnBillList_Click);
             // 
             // label4
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label4.Location = new System.Drawing.Point(34, 97);
+            this.label4.Location = new System.Drawing.Point(34, 108);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(70, 24);
             this.label4.TabIndex = 4;
@@ -302,7 +284,7 @@
             // 
             this.txtBillTitle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(255)))), ((int)(((byte)(128)))));
             this.txtBillTitle.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.txtBillTitle.Location = new System.Drawing.Point(109, 50);
+            this.txtBillTitle.Location = new System.Drawing.Point(109, 56);
             this.txtBillTitle.Name = "txtBillTitle";
             this.txtBillTitle.Size = new System.Drawing.Size(767, 32);
             this.txtBillTitle.TabIndex = 3;
@@ -311,7 +293,7 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.label2.Location = new System.Drawing.Point(41, 53);
+            this.label2.Location = new System.Drawing.Point(41, 59);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(63, 24);
             this.label2.TabIndex = 2;
@@ -339,9 +321,9 @@
             // panel4
             // 
             this.panel4.Controls.Add(this.dataGridView1);
-            this.panel4.Location = new System.Drawing.Point(265, 311);
+            this.panel4.Location = new System.Drawing.Point(265, 284);
             this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(886, 282);
+            this.panel4.Size = new System.Drawing.Size(886, 318);
             this.panel4.TabIndex = 16;
             // 
             // dataGridView1
@@ -354,7 +336,7 @@
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.RowHeadersWidth = 51;
             this.dataGridView1.RowTemplate.Height = 24;
-            this.dataGridView1.Size = new System.Drawing.Size(886, 282);
+            this.dataGridView1.Size = new System.Drawing.Size(886, 318);
             this.dataGridView1.TabIndex = 0;
             this.dataGridView1.UseWaitCursor = true;
             // 
@@ -366,13 +348,11 @@
             this.ClientSize = new System.Drawing.Size(1153, 605);
             this.Controls.Add(this.panel4);
             this.Controls.Add(this.panel3);
-            this.Controls.Add(this.panel2);
             this.Controls.Add(this.panel1);
             this.Name = "FrmBilling";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "FrmBilling";
-            this.panel2.ResumeLayout(false);
-            this.panel2.PerformLayout();
+            this.Text = "Ödeme & Fatura Formu";
+            this.Load += new System.EventHandler(this.FrmBilling_Load_1);
             this.panel1.ResumeLayout(false);
             this.panel3.ResumeLayout(false);
             this.panel3.PerformLayout();
@@ -383,13 +363,11 @@
         }
 
         #endregion
-        private System.Windows.Forms.Panel panel2;
-        private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Button button7;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Button button8;
-        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Button btnBanksForm;
         private System.Windows.Forms.Button button6;
         private System.Windows.Forms.Button button4;
         private System.Windows.Forms.Button button3;
